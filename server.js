@@ -81,7 +81,7 @@ const sampleQuestions = [
   {
     id: "frage11",
     text: "Wie viele Mitarbeitende hat der größte Funktionsbereich innerhalb des Bereichs 102?",
-    answer: 33,
+    answer: 34,
     unit: "Mitarbeitende"
   },
   {
